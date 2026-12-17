@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Cal the calendar mascot wearing a crown and saying poke me">
+  <defs>
+    <clipPath id="tile">
+      <rect width="220" height="220" rx="36" />
+    </clipPath>
+    <pattern id="caldots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#2A1608" opacity="0.14" />
+    </pattern>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="220" height="220" fill="#FF8A1E" />
+    <rect width="220" height="220" fill="url(#caldots)" />
+    <circle cx="0" cy="0" r="92" fill="#F2710C" />
+    <circle cx="220" cy="210" r="96" fill="#FF9D42" />
+    <circle cx="186" cy="42" r="30" fill="none" stroke="#FFF6E8" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10" />
+    <rect x="24" y="40" width="16" height="7" rx="2" fill="#FFD24A" transform="rotate(-24 32 44)" />
+    <rect x="176" y="154" width="15" height="7" rx="2" fill="#177A4A" transform="rotate(28 183 158)" />
+    <circle cx="30" cy="150" r="6" fill="#FFF6E8" />
+
+    <!-- Cal -->
+    <g transform="translate(12.8 6.7) scale(1.08)">
+      <rect x="58" y="16" width="12" height="30" rx="6" fill="#177A4A" stroke="#2A1608" stroke-width="4.5" />
+      <rect x="110" y="16" width="12" height="30" rx="6" fill="#177A4A" stroke="#2A1608" stroke-width="4.5" />
+      <g>
+        <path d="M72 35 L70 12 L82 20 L90 8 L98 20 L110 12 L108 35 Z" fill="#FFD24A" stroke="#2A1608" stroke-width="3.5" stroke-linejoin="round" />
+        <circle cx="70" cy="12" r="2.8" fill="#E8503A" stroke="#2A1608" stroke-width="2.2" />
+        <circle cx="90" cy="8" r="3" fill="#E8503A" stroke="#2A1608" stroke-width="2.2" />
+        <circle cx="110" cy="12" r="2.8" fill="#E8503A" stroke="#2A1608" stroke-width="2.2" />
+        <circle cx="90" cy="27" r="2.8" fill="#177A4A" stroke="#2A1608" stroke-width="1.8" />
+      </g>
+      <rect x="38" y="34" width="104" height="112" rx="20" fill="#FFD24A" stroke="#2A1608" stroke-width="5" />
+      <circle cx="57" cy="104" r="8" fill="#E8503A" opacity="0.65" />
+      <circle cx="123" cy="104" r="8" fill="#E8503A" opacity="0.65" />
+      <g fill="none" stroke="#2A1608" stroke-width="4.5" stroke-linecap="round">
+        <path d="M62 71 Q72 64 82 69" />
+        <path d="M98 69 Q108 64 118 71" />
+      </g>
+      <g fill="none" stroke="#2A1608" stroke-width="5.5" stroke-linecap="round">
+        <path d="M62 92 Q72 77 82 92" />
+        <path d="M98 92 Q108 77 118 92" />
+      </g>
+      <path d="M73 106 Q90 112 107 106 Q105 131 90 131 Q75 131 73 106 Z" fill="#2A1608" stroke="#2A1608" stroke-width="3" stroke-linejoin="round" />
+      <path d="M81 123 Q90 115 99 123 Q90 132 81 123 Z" fill="#E8503A" />
+    </g>
+
+    <!-- Poke me pill -->
+    <rect x="60" y="180" width="104" height="28" rx="10" fill="#FFD24A" stroke="#2A1608" stroke-width="3.2" />
+    <text x="112" y="199" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="13" letter-spacing="2.6" fill="#2A1608">POKE ME</text>
+  </g>
+</svg>

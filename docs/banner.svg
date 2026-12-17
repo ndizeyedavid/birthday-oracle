@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="Birthday Oracle: Cal the calendar mascot peeking over the Guess-o-Matic machine">
+  <defs>
+    <clipPath id="frame">
+      <rect width="1280" height="340" rx="28" />
+    </clipPath>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.7" fill="#2A1608" opacity="0.14" />
+    </pattern>
+    <clipPath id="stageClip">
+      <rect x="856" y="82" width="340" height="204" rx="26" />
+    </clipPath>
+    <g id="cal">
+      <g fill="none" stroke="#2A1608" stroke-linecap="round">
+        <path d="M42 110 Q28 118 22 132" stroke-width="6" />
+        <path d="M138 110 Q152 118 158 132" stroke-width="6" />
+      </g>
+      <circle cx="20" cy="136" r="8" fill="#FFD24A" stroke="#2A1608" stroke-width="4" />
+      <circle cx="160" cy="136" r="8" fill="#FFD24A" stroke="#2A1608" stroke-width="4" />
+      <rect x="58" y="16" width="12" height="30" rx="6" fill="#177A4A" stroke="#2A1608" stroke-width="4.5" />
+      <rect x="110" y="16" width="12" height="30" rx="6" fill="#177A4A" stroke="#2A1608" stroke-width="4.5" />
+      <rect x="38" y="34" width="104" height="112" rx="20" fill="#FFD24A" stroke="#2A1608" stroke-width="5" />
+      <circle cx="57" cy="104" r="7" fill="#E8503A" opacity="0.55" />
+      <circle cx="123" cy="104" r="7" fill="#E8503A" opacity="0.55" />
+      <g fill="none" stroke="#2A1608" stroke-width="4.5" stroke-linecap="round">
+        <path d="M63 74 Q72 69 81 73" />
+        <path d="M99 73 Q108 69 117 74" />
+      </g>
+      <rect x="66" y="81" width="12" height="18" rx="6" fill="#2A1608" />
+      <rect x="102" y="81" width="12" height="18" rx="6" fill="#2A1608" />
+      <path d="M79 110 Q90 120 101 110" fill="none" stroke="#2A1608" stroke-width="5" stroke-linecap="round" />
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Canvas -->
+    <rect width="1280" height="340" fill="#FF8A1E" />
+    <rect width="1280" height="340" fill="url(#dots)" />
+
+    <!-- Flat blobs -->
+    <circle cx="10" cy="10" r="190" fill="#F2710C" />
+    <circle cx="1270" cy="310" r="190" fill="#F2710C" />
+    <circle cx="20" cy="350" r="120" fill="#FF9D42" />
+    <circle cx="1240" cy="-20" r="110" fill="#FF9D42" />
+    <circle cx="820" cy="340" r="120" fill="#FF9D42" opacity="0.75" />
+
+    <!-- Corner rings -->
+    <circle cx="1240" cy="320" r="96" fill="none" stroke="#F2710C" stroke-width="30" opacity="0.9" />
+    <circle cx="70" cy="300" r="64" fill="none" stroke="#F2710C" stroke-width="24" opacity="0.9" />
+
+    <!-- Doodles -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M660 58 Q676 40 692 58 T724 58 T756 58" stroke="#F2710C" stroke-width="8" />
+      <path d="M84 296 L98 310 M98 296 L84 310" stroke="#FFD24A" stroke-width="7" />
+      <path d="M760 236 L770 224 L780 236 L790 224 L800 236" stroke="#2A1608" stroke-width="6" stroke-linejoin="round" opacity="0.3" />
+    </g>
+    <circle cx="690" cy="252" r="15" fill="none" stroke="#FFF6E8" stroke-width="7" />
+    <circle cx="800" cy="110" r="9" fill="#FFD24A" />
+    <circle cx="520" cy="288" r="7" fill="#2A1608" opacity="0.25" />
+    <circle cx="620" cy="98" r="6" fill="#FFF6E8" />
+    <circle cx="764" cy="160" r="5" fill="#177A4A" />
+
+    <!-- Confetti -->
+    <g>
+      <rect x="700" y="196" width="18" height="8" rx="2" fill="#FFF6E8" transform="rotate(-28 709 200)" />
+      <rect x="644" y="280" width="18" height="8" rx="2" fill="#FFD24A" transform="rotate(22 653 284)" />
+      <rect x="820" y="60" width="18" height="8" rx="2" fill="#E8503A" transform="rotate(38 829 64)" />
+      <rect x="786" y="264" width="16" height="7" rx="2" fill="#177A4A" transform="rotate(-16 794 267)" />
+    </g>
+
+    <!-- Title block -->
+    <text x="84" y="150" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="86" letter-spacing="-2.5" fill="#2A1608">Birthday Oracle</text>
+    <rect x="88" y="178" width="344" height="50" rx="15" fill="#FFD24A" stroke="#2A1608" stroke-width="4.5" />
+    <text x="260" y="211" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="19" letter-spacing="3.4" fill="#2A1608">DEFINITELY SCIENCE™</text>
+    <text x="90" y="278" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-weight="600" font-size="22" fill="#2A1608" opacity="0.82">Enter a name. Pick a month. Let the machine guess.</text>
+
+    <!-- Guess-o-Matic stage -->
+    <rect x="866" y="92" width="340" height="204" rx="26" fill="#2A1608" />
+    <rect x="856" y="82" width="340" height="204" rx="26" fill="#DDF4E7" stroke="#2A1608" stroke-width="5" />
+    <g clip-path="url(#stageClip)">
+      <circle cx="880" cy="286" r="64" fill="#B0E4CB" />
+      <circle cx="1188" cy="92" r="42" fill="#B0E4CB" />
+      <g transform="translate(872 94) scale(2.7)" fill="none" stroke="#8FD7B8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="7" y="17" width="26" height="18" rx="3" fill="#8FD7B8" fill-opacity="0.35" />
+        <rect x="4.5" y="11.5" width="31" height="7.5" rx="2.5" fill="#8FD7B8" fill-opacity="0.6" />
+        <path d="M20 12 V35" />
+        <path d="M20 11.5 C16 3.5 8 5.5 10.5 10 C12.2 12.5 16.5 12 20 11.5 Z M20 11.5 C24 3.5 32 5.5 29.5 10 C27.8 12.5 23.5 12 20 11.5 Z" fill="#8FD7B8" />
+      </g>
+      <g transform="translate(1146 250) scale(2.1) rotate(12 20 20)" fill="none" stroke="#8FD7B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="7" y="17" width="26" height="18" rx="3" fill="#8FD7B8" fill-opacity="0.35" />
+        <rect x="4.5" y="11.5" width="31" height="7.5" rx="2.5" fill="#8FD7B8" fill-opacity="0.6" />
+        <path d="M20 12 V35" />
+        <path d="M20 11.5 C16 3.5 8 5.5 10.5 10 C12.2 12.5 16.5 12 20 11.5 Z M20 11.5 C24 3.5 32 5.5 29.5 10 C27.8 12.5 23.5 12 20 11.5 Z" fill="#8FD7B8" />
+      </g>
+    </g>
+
+    <!-- Machine shadow and body -->
+    <rect x="908" y="130" width="218" height="112" rx="22" fill="#2A1608" />
+    <rect x="900" y="122" width="218" height="112" rx="22" fill="#FFF6E8" stroke="#2A1608" stroke-width="4.5" />
+    <circle cx="912" cy="136" r="3" fill="#2A1608" opacity="0.22" />
+    <circle cx="1106" cy="136" r="3" fill="#2A1608" opacity="0.22" />
+    <circle cx="912" cy="220" r="3" fill="#2A1608" opacity="0.22" />
+    <circle cx="1106" cy="220" r="3" fill="#2A1608" opacity="0.22" />
+
+    <!-- Chimney + puffs -->
+    <rect x="922" y="98" width="24" height="28" rx="6" fill="#177A4A" stroke="#2A1608" stroke-width="4" />
+    <rect x="916" y="92" width="36" height="11" rx="5.5" fill="#177A4A" stroke="#2A1608" stroke-width="4" />
+    <circle cx="934" cy="82" r="4.5" fill="#FFF6E8" stroke="#2A1608" stroke-width="3" />
+    <circle cx="924" cy="76" r="3" fill="#FFF6E8" stroke="#2A1608" stroke-width="2.6" />
+    <circle cx="942" cy="73" r="2.6" fill="#FFF6E8" stroke="#2A1608" stroke-width="2.4" />
+
+    <!-- Gears -->
+    <g transform="translate(938 180)">
+      <path d="M0.0,-20.0L3.9,-19.6L5.7,-13.9L8.3,-12.5L14.1,-14.1L16.6,-11.1L13.9,-5.7L14.7,-2.9L20.0,0.0L19.6,3.9L13.9,5.7L12.5,8.3L14.1,14.1L11.1,16.6L5.7,13.9L2.9,14.7L0.0,20.0L-3.9,19.6L-5.7,13.9L-8.3,12.5L-14.1,14.1L-16.6,11.1L-13.9,5.7L-14.7,2.9L-20.0,0.0L-19.6,-3.9L-13.9,-5.7L-12.5,-8.3L-14.1,-14.1L-11.1,-16.6L-5.7,-13.9L-2.9,-14.7Z" fill="#E8503A" stroke="#2A1608" stroke-width="3.5" stroke-linejoin="round" />
+      <circle r="6.5" fill="#FFF6E8" stroke="#2A1608" stroke-width="3" />
+      <circle r="2.2" fill="#2A1608" />
+    </g>
+    <g transform="translate(970 180)">
+      <path d="M0.0,-14.0L3.6,-13.5L5.2,-9.1L7.4,-7.4L12.1,-7.0L13.5,-3.6L10.5,0.0L10.1,2.7L12.1,7.0L9.9,9.9L5.2,9.1L2.7,10.1L0.0,14.0L-3.6,13.5L-5.3,9.1L-7.4,7.4L-12.1,7.0L-13.5,3.6L-10.5,0.0L-10.1,-2.7L-12.1,-7.0L-9.9,-9.9L-5.3,-9.1L-2.7,-10.1Z" fill="#177A4A" stroke="#2A1608" stroke-width="3.5" stroke-linejoin="round" />
+      <circle r="5" fill="#FFF6E8" stroke="#2A1608" stroke-width="3" />
+      <circle r="1.8" fill="#2A1608" />
+    </g>
+
+    <!-- Month pill + number window -->
+    <rect x="1001" y="119" width="58" height="18" rx="9" fill="#E8503A" stroke="#2A1608" stroke-width="3" />
+    <text x="1030" y="132.5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="10" letter-spacing="1.6" fill="#FFF6E8">DEC</text>
+    <rect x="992" y="142" width="76" height="58" rx="11" fill="#2A1608" />
+    <rect x="996.5" y="146.5" width="67" height="49" rx="8" fill="none" stroke="#FFD24A" stroke-opacity="0.22" stroke-width="2" />
+    <text x="1030" y="187" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="40" fill="#FFD24A">23</text>
+
+    <!-- Vent -->
+    <rect x="1000" y="207" width="60" height="13" rx="5" fill="#F3E3CB" stroke="#2A1608" stroke-width="3" />
+    <path d="M1012 211 V216 M1030 211 V216 M1048 211 V216" fill="none" stroke="#2A1608" stroke-opacity="0.35" stroke-width="2.2" stroke-linecap="round" />
+
+    <!-- Gauge (inside the body, right side) -->
+    <circle cx="1094" cy="164" r="16" fill="#FFD24A" stroke="#2A1608" stroke-width="3.5" />
+    <path d="M1084 156 L1086.5 153.5 M1104 156 L1101.5 153.5 M1094 148.5 V151" fill="none" stroke="#2A1608" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+    <line x1="1094" y1="164" x2="1101" y2="152" stroke="#2A1608" stroke-width="3" stroke-linecap="round" />
+    <circle cx="1094" cy="164" r="3.8" fill="#FFF6E8" stroke="#2A1608" stroke-width="2.5" />
+    <text x="1094" y="194" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-weight="700" font-size="6.5" letter-spacing="1.4" fill="#2A1608" opacity="0.6">MOJO</text>
+
+    <!-- Crank (outside, on the right) -->
+    <rect x="1110" y="167" width="34" height="11" rx="5" fill="#177A4A" stroke="#2A1608" stroke-width="3.5" />
+    <line x1="1144" y1="172.5" x2="1176" y2="172.5" stroke="#2A1608" stroke-width="5.5" stroke-linecap="round" />
+    <circle cx="1176" cy="172.5" r="9" fill="#E8503A" stroke="#2A1608" stroke-width="3.5" />
+    <circle cx="1144" cy="172.5" r="5.5" fill="#FFD24A" stroke="#2A1608" stroke-width="3.2" />
+
+    <!-- Cal peeking over the stage -->
+    <use href="#cal" transform="translate(1115.8 -9.5) scale(0.78)" />
+
+    <!-- A tiny sparkle-free floater: sunbeam plus -->
+    <path d="M828 286 V306 M818 296 H838" fill="none" stroke="#FFD24A" stroke-width="6" stroke-linecap="round" />
+  </g>
+</svg>
