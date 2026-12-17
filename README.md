@@ -173,6 +173,10 @@ No environment variables, no database, no secrets. Just orange.
 - "Definitely science™" is not a real accreditation. Please do not cite this in a thesis.
 - No calendars were harmed. Side effects may include cake.
 
+## License
+
+Playful [MIT](LICENSE). Fork it, remix it, ship it, show your friend. If the predicted birthday is wrong, blame the moon. Cal's fine print is included at no extra charge.
+
 <p align="center">
   <img src="docs/badge-science.svg" alt="Definitely science" />
 </p>
