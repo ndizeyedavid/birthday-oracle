@@ -39,7 +39,7 @@
     </g>
 
     <!-- Arrow 1 -->
-    <path d="M298 114 L314 100 L330 114 M314 102 V130" fill="none" stroke="#2A1608" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M292 114 H322 M312 102 L322 114 L312 126" fill="none" stroke="#2A1608" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Card 2: Month -->
     <g transform="translate(336 34)">
@@ -65,7 +65,7 @@
     </g>
 
     <!-- Arrow 2 -->
-    <path d="M598 114 L614 100 L630 114 M614 102 V130" fill="none" stroke="#2A1608" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M592 114 H622 M612 102 L622 114 L612 126" fill="none" stroke="#2A1608" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Card 3: Guess-o-Matic -->
     <g transform="translate(636 34)">
@@ -92,7 +92,7 @@
     </g>
 
     <!-- Arrow 3 -->
-    <path d="M898 114 L914 100 L930 114 M914 102 V130" fill="none" stroke="#2A1608" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M890 114 H919 M909 102 L919 114 L909 126" fill="none" stroke="#2A1608" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Card 4: Reveal -->
     <g transform="translate(934 34)">
