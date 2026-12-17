@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tangerine: #ff8a1e;
+  --color-tangerine-deep: #f2710c;
+  --color-tangerine-light: #ff9d42;
+  --color-paper: #fff6e8;
+  --color-cream: #fffdf8;
+  --color-tan: #f3e3cb;
+  --color-ink: #2a1608;
+  --color-leaf: #177a4a;
+  --color-leaf-dark: #10603a;
+  --color-sunbeam: #ffd24a;
+  --color-coral: #e8503a;
+
+  --font-display: "Caprasimo", ui-serif, Georgia, serif;
+  --font-sans: "Figtree Variable", "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-tangerine font-sans text-ink antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #2a1608;
+    color: #ffd24a;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+/* ---------- Background blobs ---------- */
+
+@keyframes blob-a {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    transform: translate3d(36px, 26px, 0) rotate(14deg) scale(1.07);
+  }
+}
+
+@keyframes blob-b {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    transform: translate3d(-32px, -34px, 0) rotate(-12deg) scale(1.05);
+  }
+}
+
+@keyframes blob-c {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    transform: translate3d(28px, -22px, 0) rotate(10deg) scale(1.08);
+  }
+}
+
+.blob {
+  border-radius: 44% 56% 62% 38% / 46% 38% 62% 54%;
+  will-change: transform;
+}
+
+.blob-a {
+  animation: blob-a 19s ease-in-out infinite alternate;
+}
+
+.blob-b {
+  border-radius: 58% 42% 38% 62% / 52% 60% 40% 48%;
+  animation: blob-b 23s ease-in-out infinite alternate;
+}
+
+.blob-c {
+  border-radius: 38% 62% 55% 45% / 60% 42% 58% 40%;
+  animation: blob-c 21s ease-in-out infinite alternate;
+}
+
+/* ---------- Background doodles ---------- */
+
+@keyframes float-a {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(10px, -14px, 0) rotate(7deg);
+  }
+}
+
+@keyframes float-b {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(-12px, 10px, 0) rotate(-6deg);
+  }
+}
+
+@keyframes float-c {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  100% {
+    transform: translate3d(8px, 12px, 0) rotate(5deg);
+  }
+}
+
+.float-1 {
+  animation: float-a 7.5s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.float-2 {
+  animation: float-b 9s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.float-3 {
+  animation: float-c 8s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: spin-slow 26s linear infinite;
+  will-change: transform;
+}
+
+.bg-dots {
+  background-image: radial-gradient(circle, rgba(42, 22, 8, 0.16) 1.5px, transparent 1.6px);
+  background-size: 26px 26px;
+  opacity: 0.5;
+}
+
+/* ---------- Step transitions ---------- */
+
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-enter {
+  animation: step-in 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes shake-x {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(5px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+}
+
+.animate-shake {
+  animation: shake-x 360ms ease-in-out both;
+}
+
+/* ---------- Speech bubble + small pops ---------- */
+
+@keyframes bubble-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.8);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(0) scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.bubble-pop {
+  animation: bubble-pop 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  transform-origin: bottom right;
+}
+
+@keyframes card-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.reveal-card {
+  animation: card-in 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .blob,
+  .float-1,
+  .float-2,
+  .float-3,
+  .spin-slow,
+  .step-enter,
+  .animate-shake,
+  .bubble-pop,
+  .reveal-card {
+    animation: none !important;
+  }
+}
