@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ndizeyedavid.github.io/birthday-oracle/"><img src="docs/badge-live.svg" alt="Live demo" /></a>
   <img src="docs/badge-science.svg" alt="Definitely science" />
   <img src="docs/badge-react.svg" alt="React + Vite + TypeScript" />
   <img src="docs/badge-gsap.svg" alt="Animated with GSAP" />
@@ -12,6 +13,10 @@
 <p align="center">
   <strong>Enter a name. Pick a month. Let the machine guess.</strong><br />
   A playful, over-engineered birthday <em>date</em> predictor with a calendar mascot who takes his job way too seriously.
+</p>
+
+<p align="center">
+  <a href="https://ndizeyedavid.github.io/birthday-oracle/"><strong>Try it live at ndizeyedavid.github.io/birthday-oracle</strong></a>
 </p>
 
 ---
@@ -121,6 +126,8 @@ npm run lint
 
 No environment variables, no database, no secrets. Just orange.
 
+Pushing to `main` runs `.github/workflows/deploy.yml`, builds the site, and deploys `dist` to **GitHub Pages** at [ndizeyedavid.github.io/birthday-oracle](https://ndizeyedavid.github.io/birthday-oracle/). The build uses a relative base path, so it works from any folder.
+
 ## Accessibility and polish
 
 - `prefers-reduced-motion` is respected: short static loading, no confetti, no 3D flip, no spinning, diagrams render their final state, CSS keyframes stop moving.
@@ -133,6 +140,9 @@ No environment variables, no database, no secrets. Just orange.
 
 ```text
 .
+├── .github/
+│   └── workflows/
+│       └── deploy.yml       builds and deploys to GitHub Pages on every push
 ├── docs/                    README art, drawn as SVG
 │   ├── banner.svg
 │   ├── flow.svg
